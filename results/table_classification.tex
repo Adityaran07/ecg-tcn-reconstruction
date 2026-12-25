@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\caption{Multi-Task Classification Macro AUC (PTB-XL Test Set; diagnostic = 5 superclasses)}
+\label{tab:classification}
+\centering
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Model} & \textbf{Diag} & \textbf{Form} & \textbf{Rhythm} & \textbf{Avg} \\
+\midrule
+Plain CNN 12-lead (own replication) & 0.906 & 0.843 & 0.872 & 0.874 \\
+Ours ResNet1D (12-lead) & 0.905 & 0.828 & 0.922 & 0.885 \\
+\midrule
+Ours Joint (3-lead) & 0.913 & 0.842 & 0.932 & 0.895 \\
+Ours Joint (4-lead) & 0.913 & 0.794 & 0.936 & 0.881 \\
+Ours Joint (5-lead) & 0.918 & 0.844 & 0.939 & 0.900 \\
+\bottomrule
+\end{tabular}
+\end{table}

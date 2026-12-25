@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\caption{Lead Reconstruction Performance (Mean on PTB-XL Test Set)}
+\label{tab:reconstruction}
+\centering
+\begin{tabular}{p{2.6cm}p{1.6cm}ccc}
+\toprule
+\textbf{Model} & \textbf{Config} & \textbf{R$^2$} & \textbf{RMSE} & \textbf{NRMSE} \\
+ & & & \textbf{(mV)} & \\
+\midrule
+CNN-LSTM (own replication) & 3-lead & 0.853 & 0.089 & 0.054 \\
+ & 4-lead & 0.858 & 0.096 & 0.053 \\
+ & 5-lead & 0.857 & 0.104 & 0.054 \\
+\midrule
+TCN (stand-alone) & 3-lead & 0.885 & 0.077 & 0.051 \\
+ & 4-lead & 0.896 & 0.081 & 0.050 \\
+ & 5-lead & 0.887 & 0.091 & 0.051 \\
+\midrule
+TCN (joint, \textbf{ours}) & 3-lead & \textbf{0.888} & \textbf{0.076} & \textbf{0.050} \\
+ & 4-lead & \textbf{0.898} & \textbf{0.080} & \textbf{0.048} \\
+ & 5-lead & \textbf{0.888} & \textbf{0.091} & \textbf{0.050} \\
+\bottomrule
+\multicolumn{5}{p{8.2cm}}{\footnotesize 3-lead: V2,V4,V5 kept;~~4-lead: V1,V3--V5 kept;~~5-lead: V1,V3,V6 kept. Baseline: authors' replication of Rajotte et al.}
+\end{tabular}
+\end{table}

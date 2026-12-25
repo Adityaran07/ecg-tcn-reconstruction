@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Joint versus separate training: macro AUC on PTB-XL fold 10 (2,198 records). Separate arms use stand-alone TCN reconstructions; the fine-tuned arm adapts only the classifier on folds 7--8 reconstructions with the TCN frozen.}
+\label{tab:joint-vs-separate}
+\centering\small
+\begin{tabular}{llcccc}
+\toprule
+Config. & Training & Diag. & Form & Rhythm & Avg.\\
+\midrule
+5-lead & Separate, unchanged classifier & 0.905 & 0.827 & 0.929 & 0.887\\
+5-lead & Separate, classifier fine-tuned & 0.918 & 0.847 & 0.938 & 0.901\\
+5-lead & Joint (end-to-end) & 0.918 & 0.844 & 0.939 & 0.900\\
+\midrule
+3-lead & Separate, unchanged classifier & 0.902 & 0.817 & 0.924 & 0.881\\
+3-lead & Separate, classifier fine-tuned & 0.908 & 0.838 & 0.924 & 0.890\\
+3-lead & Joint (end-to-end) & 0.913 & 0.842 & 0.932 & 0.895\\
+\midrule
+4-lead & Separate, unchanged classifier & 0.905 & 0.813 & 0.925 & 0.881\\
+4-lead & Separate, classifier fine-tuned & 0.917 & 0.839 & 0.929 & 0.895\\
+4-lead & Joint (end-to-end) & 0.913 & 0.794 & 0.936 & 0.881\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,25 @@
+# data, weights, caches
+*.weights.h5
+*.h5
+*.keras
+*.pth
+*.npz
+*.npy
+ecg_cache/
+ecg_outputs/
+strengthening_outputs/
+joint_vs_separate_outputs/
+second_seed_4lead_outputs/
+data/
+*.zip
+# secrets
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
